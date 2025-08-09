@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="form.css">
+    <title>Document</title>
+</head>
+<body>
+   <div class="bigform">
+    <div class="gorselbaslik">
+   <h1>Projeni Al Gel</h1>
+   <img src="proje3.jpg" alt="">
+   </div>
+   <form action="#" method="POST" enctype="multipart/form-data">
+    <h3>Kişisel Bilgiler</h3>
+      <div class="input-container">
+        <label for="name">Ad</label>
+        <input id="name" type="text" placeholder="Adınızı giriniz" name="name" required>
+      </div>
+      <div class="input-container">
+        <label for="lname">Soyad</label>
+        <input id="lname" type="text" placeholder="Soyadınızı giriniz" name="lname" required>
+      </div>
+      <div class="input-container">
+        <label for="tel">Telefon No</label>
+        <input id="tel" type="tel" placeholder="Telefon numaranızı giriniz" name="tel" required>
+      </div>
+      <div class="input-container">
+        <label for="mail">E-posta</label>
+        <input id="mail" type="mail" placeholder="E-posta adresinizi giriniz">
+      </div>
+      <div class="input-container">
+        <label for="dogumtarih">Doğum Tarihi</label>
+        <input id="dogumtarih" type="Date">
+      </div>
+
+      <h3>Proje Bilgileri</h3>
+      <div class="input-container">
+      <label for="pbaslik">Proje Başlığı</label>
+      <input id="pbaslik" placeholder="Proje başlığınızı giriniz" type="text">
+      </div>
+
+      <div class="input-container">
+      <label for="pkategori">Proje Kategorisi</label>
+      <select id="category" name="category" required>
+      <option value="makine">Makine Öğrenmesi</option>
+      <option value="yazilim">Yazılım</option>
+      <option value="derin">Derin Öğrenme</option>
+      <option value="veri">Veri Bilimi</option>
+      <option value="goruntu">Görüntü İşleme</option>
+      </select>
+      </div>
+
+      <div class="input-container">
+      <label for="pozet">Proje Özeti</label>
+      <textarea id="pozet" placeholder="Proje hakkında kısa bir açıklama"></textarea>
+      </div>
+
+      <div class="input-container">
+      <label for="purl">Proje Url</label>
+      <input id="purl" placeholder="Projenin linki" type="search">
+      </div>
+
+      <div class="input-container">
+      <label for="pdosya">Proje Dosyası</label>
+      <input id="pdosya" type="file">
+      </div>
+
+      <div class="form-actions">
+      <button type="submit" class="submit-btn">Başvuruyu Gönder</button>
+      <button type="reset" class="reset-btn">Formu Temizle</button>
+      </div>
+
+   </form>
+   </div>
+</body>
+</html>
